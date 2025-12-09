@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VIP Movies – Rạp phim online</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background"></div>
+  <header class="topbar">
+    <div class="logo">VIP<span>Cinema</span></div>
+    <nav class="nav">
+      <a href="#hero">Trang chủ</a>
+      <a href="#movies">Phim hay</a>
+      <a href="#packages">Gói VIP</a>
+      <a href="#about">Giới thiệu</a>
+    </nav>
+    <div class="actions">
+      <button class="ghost">Đăng nhập</button>
+      <button class="primary">Đăng ký VIP</button>
+    </div>
+  </header>
+
+  <section id="hero" class="hero">
+    <div class="hero__content">
+      <p class="eyebrow">Rạp phim 4K trực tuyến</p>
+      <h1>Xem phim VIP, chất lượng đỉnh cao, tốc độ cực nhanh.</h1>
+      <p class="sub">Kho phim bom tấn và series độc quyền, hỗ trợ 4K HDR, phụ đề Việt chuẩn.
+        Bắt đầu hành trình giải trí đẳng cấp ngay hôm nay.</p>
+      <div class="hero__cta">
+        <button class="primary">Xem ngay</button>
+        <button class="ghost">Dùng thử 7 ngày</button>
+      </div>
+      <div class="stats">
+        <div><strong>8.000+</strong><span>Phim và series</span></div>
+        <div><strong>120+</strong><span>Quốc gia hỗ trợ</span></div>
+        <div><strong>4K HDR</strong><span>Dolby Atmos</span></div>
+      </div>
+    </div>
+    <div class="hero__card">
+      <div class="card__label">Đang hot</div>
+      <h3>Edge of Midnight</h3>
+      <p>Một điệp vụ bí mật giữa lòng thành phố tương lai, nơi mọi quyết định đều đổi bằng mạng sống.</p>
+      <div class="tags">
+        <span>Hành động</span>
+        <span>IMAX</span>
+        <span>18+</span>
+      </div>
+      <button class="primary full">Xem trailer</button>
+    </div>
+  </section>
+
+  <section class="controls">
+    <div class="search">
+      <label for="search">Tìm kiếm phim</label>
+      <input id="search" type="text" placeholder="Nhập tên phim, diễn viên, thể loại..." />
+    </div>
+    <div class="filter">
+      <label for="category">Thể loại</label>
+      <select id="category">
+        <option value="all">Tất cả</option>
+        <option value="action">Hành động</option>
+        <option value="drama">Tâm lý</option>
+        <option value="scifi">Khoa học viễn tưởng</option>
+        <option value="romance">Lãng mạn</option>
+        <option value="animation">Hoạt hình</option>
+      </select>
+    </div>
+    <div class="filter">
+      <label for="quality">Chất lượng</label>
+      <select id="quality">
+        <option value="all">Bất kỳ</option>
+        <option value="4k">4K HDR</option>
+        <option value="1080p">Full HD</option>
+      </select>
+    </div>
+  </section>
+
+  <section id="movies" class="movies">
+    <div class="section__header">
+      <div>
+        <p class="eyebrow">Đề xuất cho bạn</p>
+        <h2>Phim nổi bật tuần này</h2>
+      </div>
+      <button class="ghost">Xem tất cả</button>
+    </div>
+    <div class="movie-grid" id="movie-grid"></div>
+  </section>
+
+  <section id="packages" class="packages">
+    <div class="section__header">
+      <div>
+        <p class="eyebrow">Gói ưu đãi</p>
+        <h2>Trải nghiệm VIP không giới hạn</h2>
+      </div>
+    </div>
+    <div class="package-grid">
+      <div class="package">
+        <p class="badge">Phổ biến</p>
+        <h3>Premium 4K</h3>
+        <p class="price">189.000đ<span>/tháng</span></p>
+        <ul>
+          <li>Streaming 4K HDR + Dolby Atmos</li>
+          <li>Tải phim offline không giới hạn</li>
+          <li>Xem đồng thời trên 4 thiết bị</li>
+        </ul>
+        <button class="primary full">Chọn gói</button>
+      </div>
+      <div class="package dark">
+        <p class="badge">Hot nhất</p>
+        <h3>VIP Family</h3>
+        <p class="price">259.000đ<span>/tháng</span></p>
+        <ul>
+          <li>Hồ sơ riêng cho từng thành viên</li>
+          <li>Kiểm soát trẻ em & gợi ý cá nhân hóa</li>
+          <li>Sự kiện livestream, concert độc quyền</li>
+        </ul>
+        <button class="primary full">Đăng ký VIP</button>
+      </div>
+      <div class="package">
+        <p class="badge">Tiết kiệm</p>
+        <h3>Standard</h3>
+        <p class="price">119.000đ<span>/tháng</span></p>
+        <ul>
+          <li>Full HD 1080p mượt mà</li>
+          <li>Không quảng cáo, tải nhanh</li>
+          <li>2 thiết bị xem đồng thời</li>
+        </ul>
+        <button class="ghost full">Dùng thử</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div>
+      <p class="eyebrow">Công nghệ lõi</p>
+      <h2>Độ trễ thấp, codec tối ưu, phụ đề chuẩn.</h2>
+      <p class="sub">Trình phát được tối ưu hóa cho tốc độ và chất lượng hình ảnh. Kết hợp máy chủ phân phối toàn cầu,
+        khả năng thích ứng bitrate và hệ thống đề xuất bằng AI giúp bạn luôn xem phim mượt mà, đúng gu.</p>
+      <div class="pill-row">
+        <span>Adaptive streaming</span>
+        <span>Dolby Atmos</span>
+        <span>Cloud CDN</span>
+        <span>Sub Việt chuẩn</span>
+      </div>
+    </div>
+    <div class="review">
+      <p class="quote">“Giao diện cực đẹp, tốc độ mở phim nhanh chưa từng thấy. Gói VIP đáng từng đồng!”</p>
+      <p class="author">— Minh Huy, Movie lover</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div>
+      <div class="logo">VIP<span>Cinema</span></div>
+      <p>Trung tâm giải trí đẳng cấp, nội dung bản quyền, tối ưu cho mọi thiết bị.</p>
+    </div>
+    <div class="footer__links">
+      <div>
+        <h4>Nội dung</h4>
+        <a href="#">Phim lẻ</a>
+        <a href="#">Series</a>
+        <a href="#">TV Shows</a>
+      </div>
+      <div>
+        <h4>Hỗ trợ</h4>
+        <a href="#">Câu hỏi thường gặp</a>
+        <a href="#">Liên hệ</a>
+        <a href="#">Điều khoản</a>
+      </div>
+      <div>
+        <h4>Kết nối</h4>
+        <a href="#">Facebook</a>
+        <a href="#">YouTube</a>
+        <a href="#">Zalo</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
