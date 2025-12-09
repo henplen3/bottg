@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineLux - Rạp phim VIP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="backdrop"></div>
+    <div class="orb orb-left"></div>
+    <div class="orb orb-right"></div>
+
+    <header class="navbar">
+      <div class="brand">
+        <div class="brand-mark">C</div>
+        <div class="brand-name">
+          <span class="brand-primary">CineLux</span>
+          <span class="brand-sub">VIP Cinema</span>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="#trending">Đang hot</a>
+        <a href="#exclusive">Độc quyền</a>
+        <a href="#vip">Gói VIP</a>
+        <a href="#series">Series</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="ghost">Đăng nhập</button>
+        <button class="primary">Đăng ký VIP</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow">Rạp phim trực tuyến 24/7</div>
+          <h1>
+            Thế giới phim <span class="accent">đỉnh cao</span>, trải nghiệm
+            <span class="accent">VIP</span> chuẩn rạp.
+          </h1>
+          <p class="lede">
+            Kho phim bản quyền siêu nét, âm thanh Dolby, tốc độ tải mượt. Cá nhân
+            hóa theo gu của bạn với bảng điều khiển trực quan và đề xuất thông
+            minh.
+          </p>
+          <div class="hero-actions">
+            <div class="search">
+              <input id="search-input" type="search" placeholder="Tìm phim, đạo diễn, diễn viên..." />
+              <button id="search-button">Tìm kiếm</button>
+            </div>
+            <div class="stats">
+              <div>
+                <strong>2.4M+</strong>
+                <span>Thành viên VIP</span>
+              </div>
+              <div>
+                <strong>8K</strong>
+                <span>Phim & Series</span>
+              </div>
+              <div>
+                <strong>4K HDR</strong>
+                <span>Chất lượng tối đa</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card" aria-label="Phim nổi bật">
+          <div class="card-overlay"></div>
+          <div class="card-content">
+            <div class="card-top">
+              <span class="chip">Độc quyền</span>
+              <span class="rating">IMDb 9.1</span>
+            </div>
+            <h2 class="card-title">Shadow Protocol</h2>
+            <p class="card-meta">Hành động · Viễn tưởng · 128 phút</p>
+            <p class="card-desc">
+              Đặc vụ ngầm cùng đội tác chiến bí mật phải ngăn chặn âm mưu công
+              nghệ lật đổ thế giới trong 48 giờ.
+            </p>
+            <div class="card-actions">
+              <button class="primary">Xem ngay</button>
+              <button class="ghost">Thêm vào danh sách</button>
+            </div>
+          </div>
+          <div class="card-visual">
+            <div class="glow"></div>
+            <div class="poster"></div>
+            <div class="progress">
+              <span>Đang xem</span>
+              <div class="bar">
+                <span style="width: 72%"></span>
+              </div>
+              <span class="time">1:07:13 / 1:48:00</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="trending" class="section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Xu hướng</p>
+            <h2>Top phim đang được stream nhiều nhất</h2>
+          </div>
+          <div class="filters" id="genre-filters"></div>
+        </div>
+        <div class="grid" id="trending-grid"></div>
+      </section>
+
+      <section id="exclusive" class="section split">
+        <div>
+          <p class="eyebrow">Trải nghiệm đẳng cấp</p>
+          <h2>Gói VIP Pro</h2>
+          <ul class="perks">
+            <li>Phát 4K HDR + Dolby Atmos, không quảng cáo.</li>
+            <li>Tải xuống ngoại tuyến, xem trên mọi thiết bị.</li>
+            <li>Phòng xem riêng với link bảo mật để rủ bạn bè.</li>
+            <li>AI gợi ý theo mood, cập nhật mỗi ngày.</li>
+          </ul>
+          <div class="cta">
+            <button class="primary">Nâng cấp ngay</button>
+            <button class="ghost">Xem bảng giá</button>
+          </div>
+        </div>
+        <div class="vip-card">
+          <div class="vip-glow"></div>
+          <div class="vip-header">
+            <span class="chip">VIP+</span>
+            <span class="badge">Tháng này</span>
+          </div>
+          <h3>CineLux Signature</h3>
+          <p class="vip-desc">Full truy cập kho phim độc quyền và suất chiếu sớm.</p>
+          <div class="vip-metrics">
+            <div><strong>0 quảng cáo</strong><span>Xem liền không gián đoạn</span></div>
+            <div><strong>4 thiết bị</strong><span>Phát song song</span></div>
+            <div><strong>Download</strong><span>Lưu trữ offline</span></div>
+          </div>
+          <button class="primary full">Dùng thử 7 ngày</button>
+        </div>
+      </section>
+
+      <section id="series" class="section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Series mới</p>
+            <h2>Bảng xếp hạng cập nhật theo thời gian thực</h2>
+          </div>
+          <a class="ghost" href="#">Xem tất cả</a>
+        </div>
+        <div class="list" id="series-list"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <h4>CineLux</h4>
+        <p>Rạp phim trực tuyến dành cho tín đồ điện ảnh.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Điều khoản</a>
+        <a href="#">Bảo mật</a>
+        <a href="#">Hỗ trợ</a>
+        <a href="#">Liên hệ</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
