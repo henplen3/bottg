@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineLux VIP – Phim chất lượng cao</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <header class="navbar">
+    <div class="logo">CineLux<span>VIP</span></div>
+    <nav>
+      <a href="#hero">Trang chủ</a>
+      <a href="#trending">Thịnh hành</a>
+      <a href="#collections">Bộ sưu tập</a>
+      <a href="#vip">VIP</a>
+    </nav>
+    <div class="nav-actions">
+      <label class="search">
+        <input id="search" type="search" placeholder="Tìm kiếm phim..." />
+        <span class="material-icon">⌕</span>
+      </label>
+      <button class="pill">Đăng nhập</button>
+      <button class="pill pill-glow">Nâng cấp</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero__background"></div>
+      <div class="hero__content">
+        <p class="eyebrow">Exclusive Premiere • Dolby Vision • 4K HDR</p>
+        <h1>Bước vào thế giới điện ảnh <span class="glow">VIP</span></h1>
+        <p class="sub">Tận hưởng kho phim bản quyền, âm thanh vòm 3D và tốc độ truyền tải mượt mà dành cho thành viên cao cấp.</p>
+        <div class="hero__meta">
+          <span class="badge">IMAX</span>
+          <span class="badge">4K Ultra</span>
+          <span class="badge badge-outline">Dolby Atmos</span>
+        </div>
+        <div class="hero__actions">
+          <button class="cta">▶ Xem ngay</button>
+          <button class="ghost">Xem trailer</button>
+        </div>
+        <div class="hero__stats">
+          <div>
+            <p class="label">Máy chủ VIP</p>
+            <strong>0s</strong>
+            <p>Thời gian trễ trung bình</p>
+          </div>
+          <div>
+            <p class="label">Kho nội dung</p>
+            <strong>12,000+</strong>
+            <p>Phim & series độc quyền</p>
+          </div>
+          <div>
+            <p class="label">Chất lượng</p>
+            <strong>99.95%</strong>
+            <p>Uptime phát trực tuyến</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero__card">
+        <p class="tag">Đề xuất hôm nay</p>
+        <h3>Vệt Sáng Cuối Trời</h3>
+        <p class="meta">Sci-Fi • 2h 18m • 4K</p>
+        <div class="progress">
+          <div class="progress__fill" style="width: 78%"></div>
+        </div>
+        <p class="progress__label">78% khán giả đánh giá xuất sắc</p>
+        <div class="avatars">
+          <span class="avatar">A</span>
+          <span class="avatar">B</span>
+          <span class="avatar">C</span>
+          <span class="avatar more">+36</span>
+        </div>
+        <button class="pill pill-glow full">Thử xem VIP</button>
+      </div>
+    </section>
+
+    <section id="trending" class="section">
+      <div class="section__header">
+        <div>
+          <p class="eyebrow">Dòng phim hot</p>
+          <h2>Thịnh hành tuần này</h2>
+        </div>
+        <div class="section__actions">
+          <button class="chip active">Tất cả</button>
+          <button class="chip">Hành động</button>
+          <button class="chip">Tâm lý</button>
+          <button class="chip">Kinh dị</button>
+        </div>
+      </div>
+      <div class="scroll-row" data-filter-group>
+        <article class="card" data-title="Nhiệm vụ Bóng Đêm" data-tags="Hành động">
+          <div class="card__image card__image--1"></div>
+          <div class="card__body">
+            <div class="card__top">
+              <p class="badge badge-outline">Mới</p>
+              <p class="rating">9.1</p>
+            </div>
+            <h3>Nhiệm vụ Bóng Đêm</h3>
+            <p class="meta">Hành động • 2h05 • 4K</p>
+            <div class="card__footer">
+              <span class="pill pill-ghost">Sub vi</span>
+              <span class="pill pill-ghost">Thuyết minh</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-title="Hồ Quang Trăng" data-tags="Tâm lý">
+          <div class="card__image card__image--2"></div>
+          <div class="card__body">
+            <div class="card__top">
+              <p class="badge">Top 1</p>
+              <p class="rating">9.5</p>
+            </div>
+            <h3>Hồ Quang Trăng</h3>
+            <p class="meta">Tâm lý • 1h50 • 4K HDR</p>
+            <div class="card__footer">
+              <span class="pill pill-ghost">Dolby Vision</span>
+              <span class="pill pill-ghost">VIP</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-title="Ký Ức Địa Ngục" data-tags="Kinh dị">
+          <div class="card__image card__image--3"></div>
+          <div class="card__body">
+            <div class="card__top">
+              <p class="badge badge-outline">Độc quyền</p>
+              <p class="rating">8.9</p>
+            </div>
+            <h3>Ký Ức Địa Ngục</h3>
+            <p class="meta">Kinh dị • 2h15 • Atmos</p>
+            <div class="card__footer">
+              <span class="pill pill-ghost">Phụ đề</span>
+              <span class="pill pill-ghost">HDR10+</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-title="Dải Ngân Hà Xanh" data-tags="Khoa học viễn tưởng">
+          <div class="card__image card__image--4"></div>
+          <div class="card__body">
+            <div class="card__top">
+              <p class="badge">Siêu phẩm</p>
+              <p class="rating">9.3</p>
+            </div>
+            <h3>Dải Ngân Hà Xanh</h3>
+            <p class="meta">Sci-Fi • 2h20 • IMAX</p>
+            <div class="card__footer">
+              <span class="pill pill-ghost">Thuyết minh</span>
+              <span class="pill pill-ghost">4K HDR</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="vip" class="section highlight">
+      <div class="section__header">
+        <div>
+          <p class="eyebrow">Chế độ đặc quyền</p>
+          <h2>Trải nghiệm VIP đúng nghĩa</h2>
+          <p class="sub">Đăng ký gói VIP để mở khóa đường truyền ưu tiên, chất lượng hình ảnh sắc nét và xem cùng lúc trên nhiều thiết bị.</p>
+        </div>
+        <button class="pill pill-glow">Nâng cấp ngay</button>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <h3>Dolby Atmos</h3>
+          <p>Âm thanh 3D lôi cuốn, nghe rõ từng hơi thở của nhân vật.</p>
+        </div>
+        <div class="feature">
+          <h3>Đa thiết bị</h3>
+          <p>Đồng bộ điện thoại, TV, laptop với hồ sơ cá nhân hóa.</p>
+        </div>
+        <div class="feature">
+          <h3>Tải nhanh</h3>
+          <p>Chế độ tải ngoại tuyến tốc độ cao, không lo mất kết nối.</p>
+        </div>
+        <div class="feature">
+          <h3>Phòng chiếu nhóm</h3>
+          <p>Xem cùng bạn bè với chat realtime và reaction siêu ngầu.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="collections" class="section">
+      <div class="section__header">
+        <div>
+          <p class="eyebrow">Phối cảnh điện ảnh</p>
+          <h2>Bộ sưu tập tinh tuyển</h2>
+        </div>
+        <button class="ghost">Xem tất cả</button>
+      </div>
+      <div class="collection-grid">
+        <div class="collection-card cold">
+          <div class="collection-card__content">
+            <p class="tag">Chọn lọc</p>
+            <h3>Cyberpunk Neon</h3>
+            <p class="meta">Thành phố ánh sáng & bản nhạc synthwave mê hoặc</p>
+          </div>
+          <button class="pill pill-ghost">Khám phá</button>
+        </div>
+        <div class="collection-card warm">
+          <div class="collection-card__content">
+            <p class="tag">Xu hướng</p>
+            <h3>Rom-Com Glow</h3>
+            <p class="meta">Những chuyện tình bay bổng và đầy sắc màu</p>
+          </div>
+          <button class="pill pill-ghost">Khám phá</button>
+        </div>
+        <div class="collection-card luxe">
+          <div class="collection-card__content">
+            <p class="tag">VIP</p>
+            <h3>Premium Originals</h3>
+            <p class="meta">Phim độc quyền sản xuất riêng cho hội viên</p>
+          </div>
+          <button class="pill pill-ghost">Khám phá</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <p class="logo">CineLux<span>VIP</span></p>
+      <p class="meta">Đẳng cấp xem phim trực tuyến với giao diện đậm chất rạp chiếu.</p>
+    </div>
+    <div class="footer__links">
+      <a href="#">Điều khoản</a>
+      <a href="#">Chính sách</a>
+      <a href="#">Hỗ trợ</a>
+    </div>
+    <p class="copyright">© 2024 CineLux. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
